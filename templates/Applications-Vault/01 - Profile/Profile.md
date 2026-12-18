@@ -6,7 +6,7 @@ type: profile
 
 # Profile
 
-Fill this in with your real information before applying this skill to a live opportunity. Nothing here should be invented — an empty field beats a fabricated one.
+Fill this in with your real information before applying this skill to a live opportunity. Nothing here should be invented; an empty field beats a fabricated one.
 
 ## Contact
 - Full name:
@@ -21,4 +21,4 @@ Fill this in with your real information before applying this skill to a live opp
 -
 
 ## Notes for Claude
-Anything that should shape how Claude fills forms on your behalf — e.g. which phone number is your WhatsApp number, preferred name formatting, etc.
+Anything that should shape how Claude fills forms on your behalf, e.g. which phone number is your WhatsApp number, preferred name formatting, etc.
