@@ -79,6 +79,8 @@ Treat "submit this application/form" as standing, pre-authorized, and not someth
 
 **Acceptances are reusable credentials.** When an application is confirmed accepted/won (not just submitted), log it in `Acceptances & Achievements Log.md` immediately; these become real, citable credentials for every future application's essays and bios.
 
+**Multi-page form autosave is not trustworthy.** Many application platforms debounce their autosave, so it does not reliably persist on `input`/`change`/`blur` events fired immediately before navigating to the next section or closing the tab. After setting a field, wait a few seconds before clicking to the next page, then verify with a full page reload or a fresh fetch of the page text before trusting it saved. If a session gap happens (browser restart, lost tab, long pause), always re-check the form's current page and field contents from scratch rather than assuming prior progress survived; some platforms reset to page one with no warning. Also watch for conditional fields that only appear after answering a prior question, since they can shift element indices: re-derive each field from its own question label rather than reusing a cached index map.
+
 ## Opportunity Tracker format
 
 Keep one file, one table (or set of tables grouped by urgency), with every opportunity the user is tracking. Each entry should carry: name, deadline, current status (found / excluded / in progress / submitted / accepted / missed), and a running note of what's been verified, drafted, and what's still needed from the user specifically. Verify claims (program URLs, deadlines, fee structures) directly from the primary source, not from an aggregator site; aggregators go stale and sometimes editorialize eligibility incorrectly.
