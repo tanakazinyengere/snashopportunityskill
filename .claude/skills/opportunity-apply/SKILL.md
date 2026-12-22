@@ -81,6 +81,26 @@ Treat "submit this application/form" as standing, pre-authorized, and not someth
 
 **Multi-page form autosave is not trustworthy.** Many application platforms debounce their autosave, so it does not reliably persist on `input`/`change`/`blur` events fired immediately before navigating to the next section or closing the tab. After setting a field, wait a few seconds before clicking to the next page, then verify with a full page reload or a fresh fetch of the page text before trusting it saved. If a session gap happens (browser restart, lost tab, long pause), always re-check the form's current page and field contents from scratch rather than assuming prior progress survived; some platforms reset to page one with no warning. Also watch for conditional fields that only appear after answering a prior question, since they can shift element indices: re-derive each field from its own question label rather than reusing a cached index map.
 
+### 6. The 10X improvement loop: never normalize a rejection, critique every outcome
+
+A rejection is never closed out with "the program was just competitive" as the only explanation, even when the rejection notice itself says that. Before marking any application rejected (or accepted) in the tracker, run a real critique pass:
+
+1. Find the funder's own published judging/selection criteria (search "[funder name] judging criteria" or "selection criteria" and fetch the actual page; don't assume generic criteria apply to every program). Most serious funders publish this somewhere.
+2. Check the actual submitted content, field by field, against each named criterion's own definition, not just against an AI-detection ceiling. Passing AI-detection and satisfying a judging rubric are different targets.
+3. Name at least one concrete, specific weakness on re-read, never zero. There is almost always a sharper version of the application that would have scored better, even when the draft looked solid at submission time.
+4. Feed any generalizable lesson back into this skill (a new operating rule, a new worked example) so the system actually gets harder to beat over time, not just the one tracker entry.
+
+This applies to every single application, win or lose. A win still gets a critique pass, since the goal is a system that keeps improving, not one that only reacts to failure.
+
+**What reviewers actually reward, confirmed directly from funders' own published criteria:**
+- **MIT Solve**: Alignment (does the solution address the challenge's actual stated question), Potential for Impact ("a solution would score lower... if the theory of how it could change lives does not make logical sense," higher when it does, meaning real numbers beat a plausible-sounding mechanism), Feasibility (a realistic, credible team and plan), Innovative Approach (a genuinely new technology/model/process), Human-Centered Design, Scalability (a real financial-viability and scale plan).
+- **Echoing Green**: Idea Criteria (Changing Systems: root causes, not symptoms; Equity-Centered: explicit, not incidental; Innovation: explicit awareness of and differentiation from existing approaches, not novelty in isolation) and Leader Criteria (Purpose Alignment: why you, why now; Relationship to and Expertise on the Issue: proximity as an asset; Leadership Qualities: vision plus the ability to drive it to a concrete goal).
+- **The pattern that recurs across funders**: reviewers reward concrete, specific, named evidence (a number, a named partner, a named point of differentiation from existing approaches) over a well-written but unanchored claim of impact or novelty.
+
+### 7. Impact Model / SDG framing
+
+For any social-impact, environmental, or development-themed opportunity, include an explicit Impact Model section in the draft before the application is written: name which UN Sustainable Development Goals the project advances (don't force a fit; only name the ones that genuinely apply), and sketch a short theory of change (the specific activity leads to a specific outcome leads to a specific longer-term impact). This is not decoration. Several funders either score it directly or treat it as a proxy for how seriously the applicant has thought through their own causal logic, which is also exactly what the Potential for Impact / Changing Systems criteria above are checking for.
+
 ## Opportunity Tracker format
 
 Keep one file, one table (or set of tables grouped by urgency), with every opportunity the user is tracking. Each entry should carry: name, deadline, current status (found / excluded / in progress / submitted / accepted / missed), and a running note of what's been verified, drafted, and what's still needed from the user specifically. Verify claims (program URLs, deadlines, fee structures) directly from the primary source, not from an aggregator site; aggregators go stale and sometimes editorialize eligibility incorrectly.
